@@ -4,7 +4,7 @@ start !
 brackeys - you tube
 top down 2d shooting game - Unity
 
-*test_2D_Movement
+*[test_2D_Movement]
 
 brackeys - youtube top down 2d movement - Unity (https://youtu.be/whzomFgjT50)
 에셋스토어의 Tiny RPG Forest 무료 에셋 사용
