@@ -6,5 +6,4 @@ brackeys - youtube top down 2d movement - Unity (https://youtu.be/whzomFgjT50)
 타일맵과 캐릭터 움직임 구현
 
 움직였을 경우 움직임 애니메이션 존재
-
 맵은 타일맵을 이용하여 간단히 제작
