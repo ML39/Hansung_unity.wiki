@@ -1,4 +1,5 @@
 brackeys - youtube top down 2d movement - Unity (https://youtu.be/whzomFgjT50)
+
 에셋스토어의 Tiny RPG Forest, Warped Caves 무료 에셋 사용
 동영상에서 사용된 Armored Soldier는 유료로 전환되었기에 캐릭터와 총알을 Tiny RPG Forest에 있는 궁수와 화살로 대체
 
